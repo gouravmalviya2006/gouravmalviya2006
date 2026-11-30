@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Gourav Malviya 👋
 
-<!--
-**gouravmalviya2006/gouravmalviya2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a passionate Computer Science student interested in Web Development and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech CSE Student
+- 💻 Learning Full Stack Web Development
+- 🚀 Building projects using HTML, CSS and JavaScript
+- 🌱 Improving my programming and problem-solving skills
+- 💼 Internship Experience at AlphaWizz Technologies
+
+### 🛠️ Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Node.js
+- MongoDB
+- Git & GitHub
+
+### 📌 My Projects
+
+- [Student Management System](https://github.com/gouravmalviya2006/student-management-system)
+
+### 🔗 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/gourav-malviya-595b212a5/
+- GitHub: https://github.com/gouravmalviya2006
+
+---
+⭐ Thanks for visiting my profile!
